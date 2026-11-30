@@ -15,3 +15,14 @@ def read_cases(remaining, results):
     expected_count = int(input())
     results.append(solve_case(expected_count, input()))
     read_cases(remaining - 1, results)
+
+
+def main():
+    case_count = int(input())
+    results = []
+    read_cases(case_count, results)
+    print(*results, sep="\n", flush=True)
+
+
+if __name__ == "__main__":
+    main()
